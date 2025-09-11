@@ -1,10 +1,13 @@
 {
-  "name": "@repo/ui",
+  "name": "@benuzor/ui-test",
   "version": "0.0.0",
-  "private": true,
+  "private": false,
   "exports": {
     "./*": "./src/*.tsx",
     ".": "./src/index.ts"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "lint": "eslint . --max-warnings 0",
