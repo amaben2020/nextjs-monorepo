@@ -1,4 +1,5 @@
 import { Code, Button, AuthProvider } from '@repo/ui';
+import PokemonList from '@repo/ui/Pokemon/PokemonList';
 
 export default function Home() {
   return (
@@ -13,6 +14,8 @@ export default function Home() {
       <AuthProvider>
         <div>Auth Provider</div>
       </AuthProvider>
+
+      <PokemonList />
     </div>
   );
 }

@@ -3,6 +3,6 @@
   "compilerOptions": {
     "outDir": "dist"
   },
-  "include": ["src", "../ui-auth"],
+  "include": ["src", "../ui-auth", "src/Pokemon"],
   "exclude": ["node_modules", "dist"]
 }
