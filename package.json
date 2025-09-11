@@ -10,6 +10,7 @@
     "clean": "rimraf node_modules */**/node_modules"
   },
   "devDependencies": {
+    "@minishop/ui-kit": "*",
     "prettier": "^3.6.2",
     "rimraf": "^6.0.1",
     "turbo": "^2.5.6",
